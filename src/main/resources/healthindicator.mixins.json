@@ -1,0 +1,2 @@
+{"required":true,"package":"com.healthind.mixin","compatibilityLevel":"JAVA_25",
+"client":["StateMixin","ExtractMixin","SubmitMixin"],"injectors":{"defaultRequire":1}}
